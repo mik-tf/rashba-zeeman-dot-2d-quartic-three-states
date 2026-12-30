@@ -1,0 +1,4 @@
+PASS: Exact algebraic quartic dispersion & spin-projector identities over Q
+PASS: Exact algebraic supercritical ring square identities over Q
+PASS: Sampled rational arithmetic checks (compression scalars, L_+ - L_- gap, log quotient, ring curvature)
+EXACT_ALL_PASS

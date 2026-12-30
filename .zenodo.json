@@ -1,0 +1,31 @@
+{
+  "title": "Three-State Weak-Coupling Count and Spin-Channel Logarithmic Splitting at Quartic Criticality, and Supercritical Ring Comparison, in the 2D Radial Rashba-Zeeman Quantum Dot",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/rashba-zeeman-dot-2d-quartic-three-states",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We analyze weak-coupling discrete spectrum of the two-dimensional radial Rashba-Zeeman Hamiltonian H(v) = (-Delta - v U(r))I + alpha_R(-i sigma_y partial_x + i sigma_x partial_y) + D sigma_z on L^2(R^2; C^2) for D &gt; 0 and nonzero bounded nonnegative radial U with rapid decay. At quartic criticality alpha_R^2 = 2D (c = 1/(2D)), radial Hankel Birman-Schwinger reduction yields a sharp three-way angular-momentum trichotomy across n = j + 1/2 in Z: n = 0 (j = -1/2) collapses algebraically as eps/v^2 -&gt; pi^2 M_0^2/(16c); the doublet n = +/-1 exhibits strict spin-dependent logarithmic splitting v ln(1/eps_n) -&gt; 4c/L_n with L_- = M_2/4 (j = -3/2) and L_+ = M_2/4 + M_0/(2D) &gt; L_- (j = +1/2); and every |n| &gt;= 2 satisfies a uniform O(1) threshold bound giving positive critical couplings v_c(j) &gt; 0. Uniform orthogonal-complement compression proves that H(v) has exactly three bound states below -D for all sufficiently small v &gt; 0. Above criticality (alpha_R^2 &gt; 2D), every angular channel collapses algebraically as eps_j(v) ~ c_j v^2 on the Mexican-hat ring p_0 &gt; 0. Five core algebraic, conditional compression, and differential identities are formalized in Lean 4, alongside pure-NumPy/mpmath numerical illustrations.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Rashba spin-orbit coupling",
+    "Zeeman splitting",
+    "quartic dispersion",
+    "Birman-Schwinger principle",
+    "weak-coupling bound states",
+    "quantum dot"
+  ],
+  "language": "eng"
+}

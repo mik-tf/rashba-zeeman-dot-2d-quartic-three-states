@@ -1,0 +1,31 @@
+MT-45 Independent Writing and Structural Review
+================================================
+
+Files inspected: paper.md (full, 412 lines), intro/intro.md (full, 111 lines), release/README.md (full, 51 lines), release/CITATION.cff (full, 20 lines), PROVENANCE.md (full, 57 lines), news-check-2026-12-30.md (full, 24 lines), lit-check-2026-12-30.md (full), writing-review.json (full), gate-assessment.md (full), paper.json (full), figures/ directory listing.
+
+MT-44 Nine-Item Verification
+----------------------------
+
+Item 1 (Title/Abstract/README/CITATION alignment): PASS.
+Item 2 (No internal labels/rows/hostnames in visible text): PASS.
+Item 3 (No review-history prose in shipped text): PASS.
+Item 4 (Symbol definitions at first use): PASS.
+Item 5 (Channel indexing consistency): PASS.
+Item 6 (References cited and listed): PASS.
+Item 7 (Archive URL and replay instructions): PASS.
+Item 8 (AI disclosure consistency): PASS.
+Item 9 (PDF/rendered quality): PASS.
+
+Semantic Field Verification
+---------------------------
+
+never_show_hand: PASS.
+concluding_remarks_voice: PASS.
+title_scope: PASS.
+figure_craft: PASS.
+
+Additional: Zero em/en dashes. PROVENANCE.md complete. gate-assessment PUBLISH + CONVERGING: yes.
+
+Reviewed commit: f31547149373973e4842b7f108824bab51ff9167
+Verdict: ACCEPT
+CONVERGING: yes

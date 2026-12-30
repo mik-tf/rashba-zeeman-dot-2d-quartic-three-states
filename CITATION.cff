@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Three-State Weak-Coupling Count and Spin-Channel Logarithmic Splitting at Quartic Criticality, and Supercritical Ring Comparison, in the 2D Radial Rashba-Zeeman Quantum Dot"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/rashba-zeeman-dot-2d-quartic-three-states"
+license: CC-BY-4.0
+keywords:
+  - Rashba spin-orbit coupling
+  - Zeeman splitting
+  - quartic dispersion
+  - Birman-Schwinger principle
+  - weak-coupling bound states
+  - quantum dot

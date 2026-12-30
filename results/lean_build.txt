@@ -1,0 +1,59 @@
+⚠ [18250/18254] Replayed RashbaDot.Core
+warning: RashbaDot/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran RashbaDot.Core:irArts
+warning: RashbaDot/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18254 jobs).
+--- AXIOMS ---
+'RashbaDot.quartic_dispersion_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaDot.quartic_dispersion_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaDot.uniform_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaDot.log_channel_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RashbaDot.ring_dispersion_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- LEANCHECKER ---
+LEANCHECKER_EXIT=0
+--- CHALLENGE CHECK ---
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "1f20549d4c9bdbd932c824196ef2deb252704be17430e4a1e07c84799bc32b74",
+  "lines": 42,
+  "theorems": [
+    "RashbaDot.quartic_dispersion_bounds",
+    "RashbaDot.quartic_dispersion_identity",
+    "RashbaDot.uniform_compression",
+    "RashbaDot.log_channel_split",
+    "RashbaDot.ring_dispersion_identity"
+  ],
+  "modules": [
+    "RashbaDot"
+  ],
+  "axioms": {
+    "RashbaDot.quartic_dispersion_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaDot.quartic_dispersion_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaDot.uniform_compression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaDot.log_channel_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RashbaDot.ring_dispersion_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
+LEAN_ALL_PASS
