@@ -2,7 +2,7 @@
 title: "Three trapped states at a flat band bottom: an introduction to the two-dimensional Rashba-Zeeman dot"
 description: "A plain-language introduction to how tuning spin-orbit coupling against a perpendicular magnetic field flattens the energy floor of a two-dimensional quantum dot and produces three weakly bound states."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -28,7 +28,7 @@ header_title: "Three trapped states at a flat band bottom"
 
 **Keywords.** Rashba spin-orbit coupling; Zeeman field; quantum dot; quartic dispersion; weak-coupling bound states.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822290](https://doi.org/10.5281/zenodo.25822290). This text is licensed under CC BY 4.0.*
 
 # From a bowl to a ring {#sec.bowl}
 

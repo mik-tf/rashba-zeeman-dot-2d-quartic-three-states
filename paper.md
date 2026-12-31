@@ -2,7 +2,7 @@
 title: "Three-State Weak-Coupling Count and Spin-Channel Logarithmic Splitting at Quartic Criticality, and Supercritical Ring Comparison, in the 2D Radial Rashba-Zeeman Quantum Dot"
 author: "Michaël Perreault"
 description: "At quartic criticality, we prove a three-way angular-momentum trichotomy, spin-channel logarithmic splitting, and an exact three-state weak-coupling bound-state count for the 2D radial Rashba-Zeeman quantum dot; at supercritical coupling, every channel collapses algebraically on the ring."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 35P15, 35J47, 47A75.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822290](https://doi.org/10.5281/zenodo.25822290). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -388,7 +388,7 @@ These results are scoped strictly to quartic criticality $\alpha_R^2 = 2D$ ($D >
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/rashba-zeeman-dot-2d-quartic-three-states; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/rashba-zeeman-dot-2d-quartic-three-states (DOI: 10.5281/zenodo.25822290).
 
 Verification uses exact rational polynomial checks over $\mathbb{Q}$ (`code/verify_identities.py`, generating `results/verify_identities.txt`), pure NumPy and `mpmath` numerical illustrations with zero SciPy dependency (`code/verify_rashba_dot.py`, generating `results/verify_rashba_dot.txt`), `matplotlib` for figure generation (`code/make_figures.py`), and Lean 4 v4.36.0 with Mathlib (`lean/RashbaDot/Core.lean`, `lean/Challenge.lean`, `lean/AxiomsCheck.lean`), verified via `lake build`, `lake env lean AxiomsCheck.lean` (confirming standard axioms `[propext, Classical.choice, Quot.sound]` only), `ulimit -s unlimited && lake env leanchecker RashbaDot.Core`, and `lean-challenge-check`. All commands can be replayed via `Makefile` (`make verify-sums`, `make -B check`, `make figures`, `make pdf`, `make lean`).
 

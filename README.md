@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822290](https://doi.org/10.5281/zenodo.25822290))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822290.svg)](https://doi.org/10.5281/zenodo.25822290)
 
 For a two-dimensional radial Rashba-Zeeman quantum dot at quartic criticality ($\alpha_R^2 = 2D$, $D > 0$), the research paper establishes an exact three-way angular-momentum trichotomy, explicit spin-channel logarithmic splitting, an exact weak-coupling bound-state count of three below $-D$, and a comparison with the supercritical Mexican-hat ring regime ($\alpha_R^2 > 2D$).
 
@@ -44,7 +46,7 @@ In Lean 4, `lean/RashbaDot/Core.lean` compiles with zero `sorry` and standard ax
 
 ## Cite as
 
-Michaël Perreault, *Three-State Weak-Coupling Count and Spin-Channel Logarithmic Splitting at Quartic Criticality, and Supercritical Ring Comparison, in the 2D Radial Rashba-Zeeman Quantum Dot*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Three-State Weak-Coupling Count and Spin-Channel Logarithmic Splitting at Quartic Criticality, and Supercritical Ring Comparison, in the 2D Radial Rashba-Zeeman Quantum Dot*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
